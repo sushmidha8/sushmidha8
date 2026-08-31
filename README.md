@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Bagel+Fat+One&weight=700&size=56&pause=3000&color=FF6B35&center=true&vCenter=true&width=600&lines=SUSHMIDHA+S" alt="Sushmidha S" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&text=SUSHMIDHA%20S&fontColor=ffffff&fontSize=64&fontFamily=Bagel%20Fat%20One&stroke=ffffff&strokeWidth=2&height=140" alt="Sushmidha S" />
 
 ### 💻 Software Developer in the Making · GUI & AI-Assisted Systems · Problem Solver
 
