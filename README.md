@@ -1,13 +1,6 @@
 <div align="center">
 
-```
-███████╗██╗   ██╗███████╗██╗  ██╗███╗   ███╗██╗██████╗ ██╗  ██╗ █████╗     ███████╗
-██╔════╝██║   ██║██╔════╝██║  ██║████╗ ████║██║██╔══██╗██║  ██║██╔══██╗    ██╔════╝
-███████╗██║   ██║███████╗███████║██╔████╔██║██║██║  ██║███████║███████║    ███████╗
-╚════██║██║   ██║╚════██║██╔══██║██║╚██╔╝██║██║██║  ██║██╔══██║██╔══██║    ╚════██║
-███████║╚██████╔╝███████║██║  ██║██║ ╚═╝ ██║██║██████╔╝██║  ██║██║  ██║    ███████║
-╚══════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝    ╚══════╝
-```
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12&height=140&section=header&text=SUSHMIDHA%20S&fontSize=54&fontColor=ffffff&fontAlignY=52&animation=fadeIn" width="100%"/>
 
 ### 💻 Software Developer in the Making · GUI & AI-Assisted Systems · Problem Solver
 
