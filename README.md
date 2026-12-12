@@ -193,7 +193,6 @@ class SushmidhaS:
 ## 📬 Contact
 
 - 📧 **Email:** [sushmidhaswamy08@gmail.com](mailto:sushmidhaswamy08@gmail.com)
-- 📞 **Phone:** 9042024155
 - 💻 **GitHub:** [github.com/sushmidha8](https://github.com/sushmidha8)
 - 🔗 **LinkedIn:** [linkedin.com/in/sushmidha8](https://linkedin.com/in/sushmidha8)
 
